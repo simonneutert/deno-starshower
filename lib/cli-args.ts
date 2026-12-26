@@ -57,7 +57,9 @@ export function checkCliArgumentsAndRun(cliArgs: Record<string, unknown>) {
   }
 }
 
-function verifyCliArguments(cliArgs: Record<string, unknown>): boolean {
+export function verifyCliArguments(
+  cliArgs: Record<string, unknown>,
+): boolean {
   const deepCopyOfAllowedCliArgs = { ...cliArgs };
   if ("_" in deepCopyOfAllowedCliArgs) delete deepCopyOfAllowedCliArgs["_"];
   for (const arg in deepCopyOfAllowedCliArgs) {
