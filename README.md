@@ -20,8 +20,7 @@ responses. Import mappings are defined in `deno.json`.
 ---
 
 I run this repo in a GitHub action to auto-update my
-[bridgetown](https://www.bridgetownrb.com/) based personal website, hosted on
-GitHub.\
+[personal website](https://www.simon-neutert.de), hosted via GitHub.\
 Visit my
 [GitHub Action yaml](https://github.com/simonneutert/simonneutert.github.io/blob/main/.github/workflows/deno-starshower.yml)
 for some inspiration.
